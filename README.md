@@ -1,2 +1,18 @@
-# transzformalo
-Feladatleírás: Kérje be a felhasználótól négy pontnak az (x, y) koordinátáit! A pontok koordinátáit vesszővel elválasztva kérje be (egy sorban egy pont koordinátáit). Tárolja el a pontok koordinátáit, majd hozza létre azt a listát, amelyben mindegyik pont X tengelyre tükrözött képének koordinátáit tárolja! Az új pontok koordinátáit írja a képernyőre!
+# Point mirroring across the X axis
+
+Reads four 2D points from the console, mirrors them across the X axis and prints the transformed coordinates.
+
+**Course:** Óbuda University, NIK — Programming Problem Solving (PMP)
+
+## Run
+
+```bash
+dotnet run --project ConsoleApp1
+```
+
+## Example
+
+```
+Input:  3,4
+Output: A(z) 1. pont tükrözött képe: 3, -4
+```
